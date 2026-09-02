@@ -52,17 +52,17 @@ git clone https://github.com/genapohub/b2b-need-mining-guide.git
 ```
 然后在 Trae → **设置** → **Rules & Skills** → **创建** → 上传 `b2b-need-mining-guide.zip`。
 
-### Codex
+### Codex / ZCode
 
 ```bash
 # 克隆到 skills 目录
 git clone https://github.com/genapohub/b2b-need-mining-guide.git ~/.codex/skills/b2b-need-mining-guide
 
-# 或使用 cc switch (推荐)
-git clone https://github.com/genapohub/b2b-need-mining-guide.git ~/.cc-switch/skills/b2b-need-mining-guide
+# ZCode
+git clone https://github.com/genapohub/b2b-need-mining-guide.git ~/.zcode/skills/b2b-need-mining-guide
 ```
 
-重启 CC Switch客户端/Codex客户端 后自动发现。也可以在对话中输入 `${b2b-need-mining-guide}` 手动调用。
+重启 Codex / ZCode 客户端后自动发现。也可以在对话中输入 `${b2b-need-mining-guide}` 手动调用。
 
 ### Cursor
 ```bash
